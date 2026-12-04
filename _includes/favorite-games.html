@@ -4,26 +4,30 @@
   {% for release_group in release_groups %}
   <section class="favorite-games__year" aria-labelledby="released-{{ release_group.name }}">
     <h3 id="released-{{ release_group.name }}">Released in {{ release_group.name }}</h3>
-    <ul class="favorite-games__grid">
+    <ul class="game-grid favorite-games__grid">
       {% for game in release_group.items %}
-      <li class="favorite-games__item">
-        {% if game.url and game.url != "" %}
-        <a class="favorite-games__card" href="{{ game.url | escape }}" target="_blank" rel="noopener noreferrer">
-        {% else %}
-        <div class="favorite-games__card">
-        {% endif %}
-          {% if game.image and game.image != "" %}
+      <li class="game-card favorite-games__item">
+        {% if game.image and game.image != "" %}
+          {% if game.url and game.url != "" %}
+        <a class="game-card-img-link" href="{{ game.url | escape }}" target="_blank" rel="noopener noreferrer">
+          {% else %}
+        <div class="game-card-img-link">
+          {% endif %}
           <img src="{{ game.image | relative_url }}" alt="{{ game.title | escape }} cover" loading="lazy" decoding="async">
-          {% endif %}
-          {% if game.recommended or game.playing or game.cleared %}
-          <span class="favorite-games__badges">
-            {% if game.recommended %}<span class="favorite-games__badge favorite-games__badge--recommended">Highly Recommended!</span>{% endif %}
-            {% if game.playing %}<span class="favorite-games__badge favorite-games__badge--playing">Playing</span>{% endif %}
-            {% if game.cleared %}<span class="favorite-games__badge favorite-games__badge--cleared">Cleared!</span>{% endif %}
-          </span>
-          {% endif %}
-          <span class="favorite-games__title">{{ game.title | escape }}</span>
         {% if game.url and game.url != "" %}</a>{% else %}</div>{% endif %}
+        {% endif %}
+        {% if game.recommended or game.playing or game.cleared %}
+        <span class="favorite-games__badges">
+          {% if game.recommended %}<span class="favorite-games__badge favorite-games__badge--recommended">Highly Recommended!</span>{% endif %}
+          {% if game.playing %}<span class="favorite-games__badge favorite-games__badge--playing">Playing</span>{% endif %}
+          {% if game.cleared %}<span class="favorite-games__badge favorite-games__badge--cleared">Cleared!</span>{% endif %}
+        </span>
+        {% endif %}
+        {% if game.url and game.url != "" %}
+        <a class="game-title-link favorite-games__title" href="{{ game.url | escape }}" target="_blank" rel="noopener noreferrer">{{ game.title | escape }}</a>
+        {% else %}
+        <span class="game-title-link favorite-games__title">{{ game.title | escape }}</span>
+        {% endif %}
       </li>
       {% endfor %}
     </ul>

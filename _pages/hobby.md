@@ -4,7 +4,7 @@ title: "Hobby"
 author_profile: true
 ---
 
-I translate video games as a hobby.
+I play and translate video games as a hobby.
 
 ---
 
@@ -44,8 +44,9 @@ I translate video games as a hobby.
     border-radius: 8px;
     box-shadow: 0 2px 4px rgba(0,0,0,0.08);
 }
-.game-card .badge-official {
-    background-color: #2e7d32;
+.game-card .badge-official,
+.game-card .badge-unofficial,
+.game-card .favorite-games__badge {
     color: white;
     padding: 3px 10px;
     border-radius: 12px;
@@ -54,15 +55,11 @@ I translate video games as a hobby.
     margin-bottom: 10px;
     display: inline-block;
 }
+.game-card .badge-official {
+    background-color: #2e7d32;
+}
 .game-card .badge-unofficial {
     background-color: #1565c0;
-    color: white;
-    padding: 3px 10px;
-    border-radius: 12px;
-    font-size: 0.75rem;
-    font-weight: bold;
-    margin-bottom: 10px;
-    display: inline-block;
 }
 .game-title-link {
     font-weight: 700;
@@ -82,67 +79,22 @@ I translate video games as a hobby.
     margin: 0 0 16px;
 }
 .page__content .favorite-games__grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(180px, 100%), 1fr));
-    gap: 20px;
     margin: 0;
     padding: 0;
     list-style: none;
 }
 .favorite-games__item {
     min-width: 0;
-    max-width: 240px;
-}
-.page__content .favorite-games__card {
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-    padding: 12px;
-    color: #1f2937;
-    text-align: center;
-    text-decoration: none;
-    background: #ffffff;
-    border: 1px solid #e5e7eb;
-    border-radius: 12px;
-}
-.page__content a.favorite-games__card:hover,
-.page__content a.favorite-games__card:focus-visible {
-    color: #2563eb;
-    text-decoration: underline;
-    border-color: #2563eb;
-}
-.favorite-games__card:focus-visible {
-    outline: 2px solid #2563eb;
-    outline-offset: 4px;
-}
-.favorite-games__card img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 2 / 3;
-    object-fit: cover;
-    border-radius: 8px;
-    margin-bottom: 12px;
+    margin-bottom: 0;
 }
 .favorite-games__title {
-    font-size: 1rem;
-    font-weight: 700;
-    line-height: 1.3;
+    text-decoration: underline;
 }
 .favorite-games__badges {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 6px;
-    margin-bottom: 10px;
-}
-.favorite-games__badge {
-    display: inline-block;
-    padding: 3px 10px;
-    border-radius: 12px;
-    color: #ffffff;
-    font-size: 0.875rem;
-    font-weight: 700;
-    line-height: 1.4;
 }
 .favorite-games__badge--recommended {
     background-color: #cd3636;
