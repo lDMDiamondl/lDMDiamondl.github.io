@@ -105,8 +105,8 @@ I translate video games as a hobby.
     border: 1px solid #e5e7eb;
     border-radius: 12px;
 }
-.page__content .favorite-games__card:hover,
-.page__content .favorite-games__card:focus-visible {
+.page__content a.favorite-games__card:hover,
+.page__content a.favorite-games__card:focus-visible {
     color: #2563eb;
     text-decoration: underline;
     border-color: #2563eb;
@@ -128,10 +128,30 @@ I translate video games as a hobby.
     font-weight: 700;
     line-height: 1.3;
 }
-.favorite-games__card time {
-    margin-top: 6px;
-    color: #555;
+.favorite-games__badges {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+.favorite-games__badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    color: #ffffff;
     font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+.favorite-games__badge--recommended {
+    background-color: #cd3636;
+}
+.favorite-games__badge--playing {
+    background-color: #1565c0;
+}
+.favorite-games__badge--cleared {
+    background-color: #2e7d32;
 }
 </style>
 
@@ -183,6 +203,6 @@ I translate video games as a hobby.
 
 ## Favorite Games
 
-Here are some of my favorite video games, listed by release date (newest first).
+Here are some of my favorite video games, listed by release year (newest first).
 
 {% include favorite-games.html %}

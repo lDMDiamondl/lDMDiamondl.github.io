@@ -1,14 +1,155 @@
 # Add a game by copying this template and removing the leading "# " characters.
-# Use a quoted YYYY-MM-DD release date; the page sorts newest releases first
+# Use the release year; the page sorts newest years first
 # and creates the "Released in YYYY" headings automatically.
+# Years refer to the first release of each game or specified version worldwide.
 # Store cover images in /images/game/ and use a site-relative image path.
+# Optional badges: set recommended and/or playing to true to show them.
 #
 # - title: "Game title"
-#   release_date: "2024-01-01"
+#   release_year: 2024
 #   image: "/images/game/cover.jpg"
 #   url: "https://example.com/game"
+#   recommended: false
+#   playing: false
 
 - title: "Celeste"
-  release_date: "2018-01-25"
+  release_year: 2018
   image: "/images/game/celeste.jpg"
   url: "https://store.steampowered.com/app/504230/Celeste/"
+  recommended: true
+
+- title: "Hollow Knight"
+  release_year: 2017
+  image: "/images/game/hk.jpg"
+  url: "https://store.steampowered.com/app/367520/Hollow_Knight/"
+  recommended: true
+
+- title: "Hollow Knight: Silksong"
+  release_year: 2025
+  image: "/images/game/hks.jpg"
+  url: "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/"
+  recommended: true
+
+- title: "Persona 3 Reloaded"
+  release_year: 2024
+  image: "/images/game/p3r.jpg"
+  url: "https://store.steampowered.com/app/2161700/Persona_3_Reload/"
+  playing: true
+
+- title: "Persona 3 Portable"
+  release_year: 2009
+  image: "/images/game/p3p.jpg"
+  url: "https://store.steampowered.com/app/1809700/Persona_3_Portable/"
+  playing: true
+
+- title: "Super Mario Bros. Wonder"
+  release_year: 2023
+  image: "/images/game/smw.jpg"
+  url: ""
+  recommended: true
+
+- title: "Super Mario Odyssey"
+  release_year: 2017
+  image: "/images/game/smo.jpg"
+  url: ""
+  recommended: true
+
+- title: "New Super Mario Bros."
+  release_year: 2006
+  image: "/images/game/nsmb.jpg"
+  url: ""
+  cleared: true
+
+- title: "New Super Mario Bros. 2"
+  release_year: 2012
+  image: "/images/game/nsmb2.jpg"
+  url: ""
+  cleared: true
+
+- title: "New Super Mario Bros. Wii"
+  release_year: 2009
+  image: "/images/game/nsmbw.jpg"
+  url: ""
+
+- title: "Super Mario Galaxy"
+  release_year: 2007
+  image: "/images/game/smg.jpg"
+  url: ""
+  recommended: true
+
+- title: "The Legend of Zelda: Ocarina of Time (2026)"
+  release_year: 2026
+  image: "/images/game/ootns2.jpg"
+  url: ""
+  recommended: true
+
+- title: "The Legend of Zelda: Ocarina of Time 3D"
+  release_year: 2011
+  image: "/images/game/oot3.jpg"
+  url: ""
+  cleared: true
+
+- title: "The Legend of Zelda: Ocarina of Time"
+  release_year: 1998
+  image: "/images/game/oot.jpg"
+  url: ""
+  playing: true
+
+- title: "The Legend of Zelda: Breath of the Wild"
+  release_year: 2017
+  image: "/images/game/botw.jpg"
+  url: ""
+  recommended: true
+
+- title: "The Legend of Zelda: Tears of the Kingdom"
+  release_year: 2023
+  image: "/images/game/totk.jpg"
+  url: ""
+  playing: true
+
+- title: "The Legend of Zelda: Phantom Hourglass"
+  release_year: 2007
+  image: "/images/game/zph.jpg"
+  url: ""
+  cleared: true
+
+- title: "The Legend of Zelda: Spirit Tracks"
+  release_year: 2009
+  image: "/images/game/zst.jpg"
+  url: ""
+
+- title: "The Legend of Zelda: A Link to the Past"
+  release_year: 1991
+  image: "/images/game/ltp.jpg"
+  url: ""
+  cleared: true
+
+- title: "The Legend of Zelda: A Link Between"
+  release_year: 2013
+  image: "/images/game/lbw.jpg"
+  url: ""
+  cleared: true
+
+- title: "Arknights"
+  release_year: 2019
+  image: "/images/game/arknights.jpg"
+  url: ""
+  playing: true
+
+- title: "VVVVVV"
+  release_year: 2010
+  image: "/images/game/v6.jpg"
+  url: "https://store.steampowered.com/app/70300/VVVVVV/"
+  cleared: true
+
+- title: "Undertale"
+  release_year: 2015
+  image: "/images/game/ut.jpg"
+  url: "https://store.steampowered.com/app/391540/Undertale/"
+  cleared: true
+
+- title: "Untitled Goose Game"
+  release_year: 2019
+  image: "/images/game/ugg.jpg"
+  url: "https://store.steampowered.com/app/837470/Untitled_Goose_Game/"
+  cleared: true

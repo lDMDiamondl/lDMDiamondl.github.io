@@ -1,5 +1,5 @@
-{% assign favorite_games = site.data.favorite_games | sort: "release_date" | reverse %}
-{% assign release_groups = favorite_games | group_by_exp: "game", "game.release_date | date: '%Y'" %}
+{% assign favorite_games = site.data.favorite_games | sort: "release_year" | reverse %}
+{% assign release_groups = favorite_games | group_by: "release_year" %}
 <div class="favorite-games">
   {% for release_group in release_groups %}
   <section class="favorite-games__year" aria-labelledby="released-{{ release_group.name }}">
@@ -7,11 +7,23 @@
     <ul class="favorite-games__grid">
       {% for game in release_group.items %}
       <li class="favorite-games__item">
+        {% if game.url and game.url != "" %}
         <a class="favorite-games__card" href="{{ game.url | escape }}" target="_blank" rel="noopener noreferrer">
+        {% else %}
+        <div class="favorite-games__card">
+        {% endif %}
+          {% if game.image and game.image != "" %}
           <img src="{{ game.image | relative_url }}" alt="{{ game.title | escape }} cover" loading="lazy" decoding="async">
+          {% endif %}
+          {% if game.recommended or game.playing or game.cleared %}
+          <span class="favorite-games__badges">
+            {% if game.recommended %}<span class="favorite-games__badge favorite-games__badge--recommended">Highly Recommended!</span>{% endif %}
+            {% if game.playing %}<span class="favorite-games__badge favorite-games__badge--playing">Playing</span>{% endif %}
+            {% if game.cleared %}<span class="favorite-games__badge favorite-games__badge--cleared">Cleared!</span>{% endif %}
+          </span>
+          {% endif %}
           <span class="favorite-games__title">{{ game.title | escape }}</span>
-          <time datetime="{{ game.release_date | escape }}">{{ game.release_date | date: "%b %-d, %Y" }}</time>
-        </a>
+        {% if game.url and game.url != "" %}</a>{% else %}</div>{% endif %}
       </li>
       {% endfor %}
     </ul>
