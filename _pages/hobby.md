@@ -75,6 +75,64 @@ I translate video games as a hobby.
     color: #2563eb;
     text-decoration: underline;
 }
+.favorite-games__year {
+    margin-top: 24px;
+}
+.favorite-games__year h3 {
+    margin: 0 0 16px;
+}
+.page__content .favorite-games__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(180px, 100%), 1fr));
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.favorite-games__item {
+    min-width: 0;
+    max-width: 240px;
+}
+.page__content .favorite-games__card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 12px;
+    color: #1f2937;
+    text-align: center;
+    text-decoration: none;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+.page__content .favorite-games__card:hover,
+.page__content .favorite-games__card:focus-visible {
+    color: #2563eb;
+    text-decoration: underline;
+    border-color: #2563eb;
+}
+.favorite-games__card:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 4px;
+}
+.favorite-games__card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+.favorite-games__title {
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+.favorite-games__card time {
+    margin-top: 6px;
+    color: #555;
+    font-size: 0.875rem;
+}
 </style>
 
 <div class="game-grid">
@@ -120,3 +178,11 @@ I translate video games as a hobby.
     </div>
 
 </div>
+
+---
+
+## Favorite Games
+
+Here are some of my favorite video games, listed by release date (newest first).
+
+{% include favorite-games.html %}

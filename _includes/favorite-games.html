@@ -1,0 +1,20 @@
+{% assign favorite_games = site.data.favorite_games | sort: "release_date" | reverse %}
+{% assign release_groups = favorite_games | group_by_exp: "game", "game.release_date | date: '%Y'" %}
+<div class="favorite-games">
+  {% for release_group in release_groups %}
+  <section class="favorite-games__year" aria-labelledby="released-{{ release_group.name }}">
+    <h3 id="released-{{ release_group.name }}">Released in {{ release_group.name }}</h3>
+    <ul class="favorite-games__grid">
+      {% for game in release_group.items %}
+      <li class="favorite-games__item">
+        <a class="favorite-games__card" href="{{ game.url | escape }}" target="_blank" rel="noopener noreferrer">
+          <img src="{{ game.image | relative_url }}" alt="{{ game.title | escape }} cover" loading="lazy" decoding="async">
+          <span class="favorite-games__title">{{ game.title | escape }}</span>
+          <time datetime="{{ game.release_date | escape }}">{{ game.release_date | date: "%b %-d, %Y" }}</time>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>

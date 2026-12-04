@@ -1,0 +1,14 @@
+# Add a game by copying this template and removing the leading "# " characters.
+# Use a quoted YYYY-MM-DD release date; the page sorts newest releases first
+# and creates the "Released in YYYY" headings automatically.
+# Store cover images in /images/game/ and use a site-relative image path.
+#
+# - title: "Game title"
+#   release_date: "2024-01-01"
+#   image: "/images/game/cover.jpg"
+#   url: "https://example.com/game"
+
+- title: "Celeste"
+  release_date: "2018-01-25"
+  image: "/images/game/celeste.jpg"
+  url: "https://store.steampowered.com/app/504230/Celeste/"
