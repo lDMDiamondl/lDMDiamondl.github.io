@@ -140,13 +140,11 @@
   release_year: 2005
   image: "/images/game/acww.jpg"
   url: ""
-  cleared: true
 
 - title: "Animal Crossing: New Horizons"
   release_year: 2020
   image: "/images/game/acnh.jpg"
   url: ""
-  cleared: true
 
 - title: "Arknights"
   release_year: 2019
