@@ -134,16 +134,6 @@ redirect_from:
         </div>
         <div class="cv-item">
             <div class="cv-row">
-                <span class="cv-main-text">Perceptual AI LAB (Advisor: Chanho Eom)</span>
-                <span class="cv-sub-text">Chung‑ang University</span>
-            </div>
-            <div class="cv-row">
-                <span class="cv-details-text">Undergraduate Researcher</span>
-                <span class="cv-sub-text">Feb. 2026 - Jul. 2026</span>
-            </div>
-        </div>
-        <div class="cv-item">
-            <div class="cv-row">
                 <span class="cv-main-text">Spatial AI LAB (Advisor: Jehyeong Hong)</span>
                 <span class="cv-sub-text">Hanyang University</span>
             </div>
