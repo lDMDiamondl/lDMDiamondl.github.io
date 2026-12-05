@@ -30,7 +30,7 @@
   url: "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/"
   recommended: true
 
-- title: "Persona 3 Reloaded"
+- title: "Persona 3 Reload"
   release_year: 2024
   image: "/images/game/p3r.jpg"
   url: "https://store.steampowered.com/app/2161700/Persona_3_Reload/"
@@ -145,6 +145,12 @@
 - title: "The Legend of Zelda: A Link to the Past"
   release_year: 1991
   image: "/images/game/ltp.jpg"
+  url: ""
+  cleared: true
+
+- title: "The Legend of Zelda: The Wind Waker"
+  release_year: 1991
+  image: "/images/game/zww.jpg"
   url: ""
   cleared: true
 
