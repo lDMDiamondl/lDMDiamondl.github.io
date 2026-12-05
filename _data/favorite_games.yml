@@ -42,7 +42,7 @@
   url: "https://store.steampowered.com/app/1809700/Persona_3_Portable/"
   playing: true
 
-- title: "Persona"
+- title: "Persona (PSP)"
   release_year: 2009
   image: "/images/game/persona.jpg"
   url: ""
@@ -149,7 +149,7 @@
   cleared: true
 
 - title: "The Legend of Zelda: The Wind Waker"
-  release_year: 1991
+  release_year: 2002
   image: "/images/game/zww.jpg"
   url: ""
   cleared: true
