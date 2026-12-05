@@ -152,7 +152,7 @@
   release_year: 2002
   image: "/images/game/zww.jpg"
   url: ""
-  cleared: true
+  playing: true
 
 - title: "The Legend of Zelda: A Link Between Worlds"
   release_year: 2013
