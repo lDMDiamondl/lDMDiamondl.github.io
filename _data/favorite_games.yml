@@ -42,6 +42,30 @@
   url: "https://store.steampowered.com/app/1809700/Persona_3_Portable/"
   playing: true
 
+- title: "Persona"
+  release_year: 2009
+  image: "/images/game/persona.jpg"
+  url: ""
+  playing: true
+
+- title: "Kirby: Squeak Squad"
+  release_year: 2006
+  image: "/images/game/kss.jpg"
+  url: ""
+  cleared: true
+
+- title: "Kirby Super Star Ultra"
+  release_year: 2008
+  image: "/images/game/kssu.jpg"
+  url: ""
+  cleared: true
+
+- title: "Kirby: Planet Robobot"
+  release_year: 2016
+  image: "/images/game/kpr.jpg"
+  url: ""
+  cleared: true
+
 - title: "Super Mario Bros. Wonder"
   release_year: 2023
   image: "/images/game/smw.jpg"
